@@ -110,4 +110,4 @@ ros2 run nav2_map_server map_saver_cli -f my_map
 
 ---
 
-*This project was developed as part of my undergraduate thesis in Robotics and Automation at Ho Chi Minh University of Technology.*
+*This project was developed as part of my undergraduate thesis in Robotics and Automation at Ho Chi Minh University of Technology and Engineering.*
